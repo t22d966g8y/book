@@ -1,0 +1,1 @@
+{"name": "小說閱讀器", "short_name": "小說", "start_url": "./", "display": "standalone", "background_color": "#e9eeea", "theme_color": "#e9eeea", "icons": [{"src": "icon-512.png", "sizes": "512x512", "type": "image/png"}]}
